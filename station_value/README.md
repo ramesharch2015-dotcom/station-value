@@ -23,7 +23,7 @@ Station Value answers this inside QGIS, for land value capture studies, TOD plan
    every station using MLIT's own station distances. No street data needed. The survey is held fixed.
 
 ## Install
-QGIS 3.28 or newer (QGIS 4 ready): Plugins > Manage and Install Plugins > Install from ZIP.
+QGIS 3.28 to 3.x (tested on 3.34): Plugins > Manage and Install Plugins > Install from ZIP.
 No extra Python packages are needed.
 
 ## Tested

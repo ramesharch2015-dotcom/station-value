@@ -1,8 +1,7 @@
 [general]
 name=Station Value
 qgisMinimumVersion=3.28
-qgisMaximumVersion=4.99
-supportsQt6=True
+qgisMaximumVersion=3.99
 description=How much land and home prices fall with every minute of walking from a station (land value capture).
 about=Station Value adds two Processing tools. (1) Walking distance to stations: the shortest walk on a street network from each price point to its station, in metres and minutes. (2) Price gradient by walking time: how much prices fall for every 5 more minutes on foot, comparing each point only with others at the same station (a within-station, fixed-effects estimate), with a 95% range from a station-level bootstrap and an HTML report with method text and source credits. (3) Japan in one click: loads MLIT's official land prices (L01) and prefectural land price survey (L02) for any prefecture and year, and runs the analysis for every station. Works with any price points: official land prices, sale records or rents. Pure Python and numpy; no extra installs.
 version=0.2.0
