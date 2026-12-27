@@ -200,6 +200,6 @@ The 95% range comes from {reps} bootstrap samples that redraw whole stations. Th
 <h2>Stations closest to the overall result</h2><p class="note">Good candidates for an example map (6+ points).</p>
 <table><tr><th>Station</th><th>Points</th><th>Minutes</th><th>Change per 5 min</th></tr>{tbl}</table>
 <h2>Credits for the map footer</h2><p><code>{e(credits)} | Analysis: Station Value for QGIS</code></p>
-<p class="note">Made with Station Value 0.1 for QGIS (GPL). Check prices, units and station names before publishing.</p></body></html>"""
+<p class="note">Made with Station Value 0.2 for QGIS (GPL). Check prices, units and station names before publishing.</p></body></html>"""
         with open(path, 'w', encoding='utf-8') as fh:
             fh.write(doc)

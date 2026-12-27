@@ -17,13 +17,19 @@ Station Value answers this inside QGIS, for land value capture studies, TOD plan
    (for example permitted floor area). 95% range from a bootstrap that redraws whole stations.
    Writes a station table and an HTML report with a chart, the method in plain words and credits for a map footer.
 
+3. **Japan official land prices (MLIT L01 + L02)** and **Japan station value, one click**
+   Loads Japan's official land prices (L01, 1 January) and the prefectural land price survey (L02, 1 July)
+   for any prefecture and year, straight from MLIT (downloaded once, then cached), and runs the gradient for
+   every station using MLIT's own station distances. No street data needed. The survey is held fixed.
+
 ## Install
 QGIS 3.28 or newer (QGIS 4 ready): Plugins > Manage and Install Plugins > Install from ZIP.
 No extra Python packages are needed.
 
 ## Tested
-QGIS 3.34, Japan's official land prices 2026 (MLIT L01): Tokyo 23 wards -13.2% per 5 minutes
-(95% range -15% to -11%, 645 points, 192 stations); Sapporo -17.7% (-20% to -15%, 163 points, 45 stations).
+QGIS 3.34, Japan's official land prices 2026, homes within 20 minutes:
+- L01 only: Tokyo 23 wards -13.2% per 5 minutes (95% range -15% to -11%, 645 points, 192 stations); Sapporo -17.7% (-20% to -15%, 163 points, 45 stations).
+- L01 + L02: Tokyo -13.0% (-15% to -11%, 913 points, 229 stations; stations with 6+ points 22 -> 48); Sapporo -17.4% (-20% to -15%, 202 points, 56 stations).
 
 ## Licence
 GPL-2.0-or-later. (c) 2026 Ramesh A.K. Viswanathan, reachmap.org
